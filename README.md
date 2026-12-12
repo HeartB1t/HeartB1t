@@ -104,11 +104,20 @@ HeartB1t@kali:~$ cat passion.txt
 <a href="https://github.com/HeartB1t/mirage-wifi-site">
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=HeartB1t&repo=mirage-wifi-site&hide_border=true&bg_color=0d1117&title_color=a855f7&text_color=c9d1d9&icon_color=8b5cf6" alt="MirageWiFi"/>
 </a>
+
+<sub><b>MirageWiFi</b> — Wi-Fi auditing suite · my security flagship</sub>
+
+</div>
+
+### 🧪 Beyond Security
+
+<div align="center">
+
 <a href="https://github.com/HeartB1t/VideoTranslatorAI">
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=HeartB1t&repo=VideoTranslatorAI&hide_border=true&bg_color=0d1117&title_color=a855f7&text_color=c9d1d9&icon_color=8b5cf6" alt="VideoTranslatorAI"/>
 </a>
 
-<sub><b>MirageWiFi</b> — Wi-Fi auditing suite · my main craft &nbsp;|&nbsp; <b>VideoTranslatorAI</b> — AI video dubbing, Whisper + local LLMs</sub>
+<sub><b>VideoTranslatorAI</b> — not cybersecurity, but the project that taught me the most: AI video dubbing with Whisper + local LLMs, end to end</sub>
 
 </div>
 
