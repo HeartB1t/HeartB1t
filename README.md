@@ -60,6 +60,9 @@ HeartB1t@kali:~$ cat passion.txt
 ![sqlmap](https://img.shields.io/badge/sqlmap-CC0000?style=for-the-badge&logoColor=white)
 ![Hydra](https://img.shields.io/badge/Hydra-C1121F?style=for-the-badge&logoColor=white)
 ![Hashcat](https://img.shields.io/badge/Hashcat-2D2D2D?style=for-the-badge&logoColor=white)
+![ffuf](https://img.shields.io/badge/ffuf-2B7A0B?style=for-the-badge&logoColor=white)
+![Gobuster](https://img.shields.io/badge/Gobuster-1F6FEB?style=for-the-badge&logoColor=white)
+![Impacket](https://img.shields.io/badge/Impacket-6A1B9A?style=for-the-badge&logoColor=white)
 ![BloodHound](https://img.shields.io/badge/BloodHound-C70039?style=for-the-badge&logoColor=white)
 
 **Reverse Engineering & Defense**
