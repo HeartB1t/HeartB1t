@@ -44,13 +44,23 @@ HeartB1t@kali:~$ cat passion.txt
 
 <div align="center">
 
-**Wi-Fi & Offense**
+**Wi-Fi Auditing** · _where I go deepest_
 
 ![Aircrack-ng](https://img.shields.io/badge/Aircrack--ng-1B1B1B?style=for-the-badge&logoColor=white)
 ![hostapd](https://img.shields.io/badge/hostapd-333333?style=for-the-badge&logoColor=white)
+![Kismet](https://img.shields.io/badge/Kismet-0B7285?style=for-the-badge&logoColor=white)
+![Bettercap](https://img.shields.io/badge/Bettercap-00979D?style=for-the-badge&logoColor=white)
+![Wifite](https://img.shields.io/badge/Wifite-5A189A?style=for-the-badge&logoColor=white)
+
+**Pentest & Exploitation**
+
 ![Metasploit](https://img.shields.io/badge/Metasploit-2A2A2A?style=for-the-badge&logo=metasploit&logoColor=white)
-![Nmap](https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge&logo=nmap&logoColor=white)
 ![Burp Suite](https://img.shields.io/badge/Burp%20Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white)
+![Nmap](https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge&logo=nmap&logoColor=white)
+![sqlmap](https://img.shields.io/badge/sqlmap-CC0000?style=for-the-badge&logoColor=white)
+![Hydra](https://img.shields.io/badge/Hydra-C1121F?style=for-the-badge&logoColor=white)
+![Hashcat](https://img.shields.io/badge/Hashcat-2D2D2D?style=for-the-badge&logoColor=white)
+![BloodHound](https://img.shields.io/badge/BloodHound-C70039?style=for-the-badge&logoColor=white)
 
 **Reverse Engineering & Defense**
 
