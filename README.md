@@ -89,6 +89,8 @@ HeartB1t@kali:~$ cat passion.txt
 ![Local LLM Agents](https://img.shields.io/badge/Local%20LLM%20Agents-8e2de2?style=for-the-badge&logo=probot&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
 ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
+![ChatGPT](https://img.shields.io/badge/ChatGPT-74AA9C?style=for-the-badge&logo=openai&logoColor=white)
 ![Cybersecurity Research](https://img.shields.io/badge/Cybersecurity%20Research-4a00e0?style=for-the-badge&logo=hackaday&logoColor=white)
 
 </div>
